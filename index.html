@@ -1,0 +1,281 @@
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basura Electrónica: Conciencia y Reutilización</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        accent: '#FF7D00',
+                        dark: '#1D2129',
+                        light: '#F2F3F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark bg-gray-50 scroll-smooth">
+    <!-- Encabezado Principal -->
+    <header class="bg-gradient-to-r from-primary to-secondary text-white py-16 px-4 md:px-8">
+        <div class="container mx-auto max-w-7xl">
+            <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold mb-4 text-shadow">Basura Electrónica</h1>
+            <p class="text-[clamp(1.1rem,2vw,1.3rem)] max-w-3xl opacity-90">Conoce qué es, sus características, cómo reutilizarla y aprende a crear nuevos productos a partir de residuos tecnológicos.</p>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto max-w-7xl px-4 md:px-8 py-4">
+            <ul class="flex flex-wrap gap-6 md:gap-8 font-medium justify-center md:justify-start">
+                <li><a href="#que-es" class="hover:text-primary transition-colors">¿Qué es?</a></li>
+                <li><a href="#caracteristicas" class="hover:text-primary transition-colors">Características</a></li>
+                <li><a href="#reutilizar" class="hover:text-primary transition-colors">Cómo reutilizar</a></li>
+                <li><a href="#proyecto" class="hover:text-primary transition-colors">Proyecto Práctico</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container mx-auto max-w-7xl px-4 md:px-8 py-12">
+        <!-- Sección: ¿Qué es la basura electrónica? -->
+        <section id="que-es" class="mb-20">
+            <div class="bg-white rounded-2xl shadow-lg p-8 md:p-10">
+                <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-6 flex items-center gap-3">
+                    <i class="fa fa-recycle text-secondary"></i> ¿Qué es la basura electrónica?
+                </h2>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    También llamada <strong>RAEE</strong> (Residuos de Aparatos Eléctricos y Electrónicos), se refiere a todos los dispositivos que funcionan con electricidad o baterías y que ya no se utilizan, están rotos, dañados o simplemente se han vuelto obsoletos por avances tecnológicos.
+                </p>
+                <p class="text-gray-700 leading-relaxed text-lg mt-4">
+                    Incluye una gran variedad de objetos: celulares, computadoras, televisores, electrodomésticos, cables, baterías, consolas de videojuegos, electrodomésticos pequeños, equipos de audio y video, entre muchos otros.
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección: Características -->
+        <section id="caracteristicas" class="mb-20">
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-8 text-center">Características Principales</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Tarjeta 1 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow border-l-4 border-accent">
+                    <h3 class="font-bold text-xl mb-3 text-dark">Mezcla de materiales valiosos y tóxicos</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li><span class="text-green-600 font-semibold">✅ Valiosos:</span> Oro, plata, cobre, aluminio, hierro, litio y metales raros. Una tonelada de basura electrónica contiene más oro que una tonelada de mineral extraído de mina.</li>
+                        <li><span class="text-red-600 font-semibold">⚠️ Contaminantes:</span> Plomo, mercurio, cadmio, arsénico y sustancias químicas retardantes de llama. Si se desechan mal, contaminan suelo, agua y aire, y afectan la salud humana.</li>
+                    </ul>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow border-l-4 border-accent">
+                    <h3 class="font-bold text-xl mb-3 text-dark">Composición y tamaño variado</h3>
+                    <p class="text-gray-700">
+                        Van desde microchips y componentes diminutos hasta electrodomésticos grandes. Están formados por una mezcla compleja de plásticos, metales, vidrio, cerámica y sustancias químicas, lo que los hace diferentes a cualquier otro residuo doméstico.
+                    </p>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow border-l-4 border-accent">
+                    <h3 class="font-bold text-xl mb-3 text-dark">Generación muy rápida</h3>
+                    <p class="text-gray-700">
+                        La tecnología avanza velozmente, por lo que los aparatos se vuelven obsoletos en poco tiempo y se desechan mucho antes de dejar de funcionar completamente. Se generan más de 50 millones de toneladas al año en todo el mundo.
+                    </p>
+                </div>
+
+                <!-- Tarjeta 4 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow border-l-4 border-accent">
+                    <h3 class="font-bold text-xl mb-3 text-dark">No es basura común</h3>
+                    <p class="text-gray-700">
+                        No se puede tirar a la basura habitual ni mezclar con otros desechos. Requiere procesos de tratamiento especializados para evitar daños ambientales y aprovechar sus recursos.
+                    </p>
+                </div>
+
+                <!-- Tarjeta 5 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition-shadow border-l-4 border-accent md:col-span-2 lg:col-span-2">
+                    <h3 class="font-bold text-xl mb-3 text-dark">Recursos recuperables</h3>
+                    <p class="text-gray-700">
+                        Más del 90% de los materiales que componen un aparato electrónico pueden ser recuperados, reciclados o reutilizados para fabricar nuevos productos, ahorrando materias primas naturales y energía.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Cómo reutilizar -->
+        <section id="reutilizar" class="mb-20">
+            <div class="bg-light rounded-2xl p-8 md:p-10">
+                <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-8 text-center">¿Cómo reutilizar la basura electrónica?</h2>
+                
+                <div class="space-y-8">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2 text-secondary flex items-center gap-2">
+                            <i class="fa fa-wrench"></i> 1. Reparar y extender la vida útil
+                        </h3>
+                        <p class="text-gray-700">
+                            Cambiar piezas dañadas como pantallas, baterías o teclados en lugar de comprar uno nuevo. También puedes actualizar componentes internos (memoria, disco duro) en computadoras o equipos para que sigan funcionando bien más tiempo.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2 text-secondary flex items-center gap-2">
+                            <i class="fa fa-gift"></i> 2. Reutilizar el aparato completo
+                        </h3>
+                        <p class="text-gray-700">
+                            Regalar, donar o vender lo que todavía funciona. También puedes transformarlo para otros usos: un celular viejo puede ser una cámara de seguridad o marco digital; una computadora antigua puede ser un centro multimedia.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2 text-secondary flex items-center gap-2">
+                            <i class="fa fa-puzzle-piece"></i> 3. Desmontar y aprovechar piezas
+                        </h3>
+                        <p class="text-gray-700">
+                            Extraer cables, conectores, tornillos, interruptores, pantallas o motores para usarlos en otros proyectos, reparaciones o creaciones. Las placas, chips y resistencias también sirven para manualidades o arte tecnológico.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2 text-secondary flex items-center gap-2">
+                            <i class="fa fa-truck"></i> 4. Reciclar en centros autorizados
+                        </h3>
+                        <p class="text-gray-700">
+                            Llevar los aparatos que ya no sirven a puntos de recolección oficiales o empresas certificadas. Ellos separan los materiales y extraen metales de forma segura sin contaminar. Nunca quemes, entierres o tires estos residuos en la calle.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h3 class="font-bold text-xl mb-2 text-secondary flex items-center gap-2">
+                            <i class="fa fa-paint-brush"></i> 5. Upcycling: Crear nuevos productos
+                        </h3>
+                        <p class="text-gray-700">
+                            Es la técnica más creativa: convertir desechos en objetos útiles, decorativos o artísticos con mayor valor que el original. A continuación te mostramos un ejemplo práctico paso a paso.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Proyecto Práctico -->
+        <section id="proyecto" class="mb-16">
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-primary mb-8 text-center">Proyecto Práctico: Portaobjetos con Placas Electrónicas</h2>
+            
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                <div class="p-8 md:p-10">
+                    <p class="text-gray-700 mb-8 text-lg"><strong>Producto final:</strong> Organizador de escritorio ideal para lápices, clips, tarjetas o accesorios pequeños.<br>
+                    <strong>Materiales:</strong> Placas de circuito viejas, cables o piezas electrónicas, pegamento fuerte, tijeras o sierra pequeña, lija, regla.<br>
+                    <strong>Dificultad:</strong> Fácil | <strong>Tiempo estimado:</strong> 30 - 40 minutos</p>
+
+                    <!-- Pasos del proceso -->
+                    <div class="space-y-12 mt-10">
+                        <!-- Paso 1 -->
+                        <div class="flex flex-col md:flex-row gap-8 items-center">
+                            <div class="md:w-1/3 w-full">
+                                <img src="https://imagenes 2 paso1-basura-electronica" alt="Paso 1: Recolección y limpieza de placas electrónicas" class="w-full h-auto rounded-lg shadow-md">
+                            </div>
+                            <div class="md:w-2/3 w-full">
+                                <h3 class="font-bold text-2xl text-accent mb-3">Paso 1: Recolectar y limpiar</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Selecciona placas de circuitos provenientes de computadoras, celulares, electrodomésticos o equipos viejos que ya no sirvan. Retira todo el polvo, suciedad y piezas que estén sueltas. Lava las placas con agua y jabón suave para quitar residuos, y sécalas muy bien con un paño o al aire libre antes de manipularlas.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 2 -->
+                        <div class="flex flex-col md:flex-row-reverse gap-8 items-center">
+                            <div class="md:w-1/3 w-full">
+                                <img src="https://r.mtdv.me/i/paso2-basura-electronica" alt="Paso 2: Medición y corte de piezas" class="w-full h-auto rounded-lg shadow-md">
+                            </div>
+                            <div class="md:w-2/3 w-full">
+                                <h3 class="font-bold text-2xl text-accent mb-3">Paso 2: Medir y cortar</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Diseña la forma que quieres darle: una base cuadrada o rectangular y 3 o 4 piezas para las paredes laterales. Usa una regla y un lápiz para marcar las medidas exactas sobre la placa. Corta con mucho cuidado usando herramientas adecuadas. Al terminar, pasa una lija fina por los bordes cortados para suavizarlos y evitar cortes.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 3 -->
+                        <div class="flex flex-col md:flex-row gap-8 items-center">
+                            <div class="md:w-1/3 w-full">
+                                <img src="https://r.mtdv.me/i/paso3-basura-electronica" alt="Paso 3: Armado de la estructura" class="w-full h-auto rounded-lg shadow-md">
+                            </div>
+                            <div class="md:w-2/3 w-full">
+                                <h3 class="font-bold text-2xl text-accent mb-3">Paso 3: Armar la estructura</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Une primero las piezas de las paredes entre sí formando el perímetro, y luego pégalas sobre la base. Utiliza pegamento fuerte o resina especial para plásticos y metales. Asegúrate de que las piezas queden rectas y bien alineadas. Deja secar el tiempo necesario (entre 10 y 15 minutos) para que quede firme y estable.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 4 -->
+                        <div class="flex flex-col md:flex-row-reverse gap-8 items-center">
+                            <div class="md:w-1/3 w-full">
+                                <img src="https://r.mtdv.me/i/paso4-basura-electronica" alt="Paso 4: Decoración con detalles electrónicos" class="w-full h-auto rounded-lg shadow-md">
+                            </div>
+                            <div class="md:w-2/3 w-full">
+                                <h3 class="font-bold text-2xl text-accent mb-3">Paso 4: Decorar con detalles</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Añade personalidad a tu creación usando los mismos residuos electrónicos: coloca cables, conectores, botones o piezas pequeñas para adornar bordes, esquinas o superficies. Puedes dejar el color original de las placas (verde, azul, negro con detalles dorados) o pintar partes si lo deseas, manteniendo siempre el estilo tecnológico.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Paso 5 -->
+                        <div class="flex flex-col md:flex-row gap-8 items-center">
+                            <div class="md:w-1/3 w-full">
+                                <img src="https://r.mtdv.me/i/paso5-basura-electronica" alt="Paso 5: Producto final terminado" class="w-full h-auto rounded-lg shadow-md">
+                            </div>
+                            <div class="md:w-2/3 w-full">
+                                <h3 class="font-bold text-2xl text-accent mb-3">Paso 5: Terminar y usar</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Revisa que todas las uniones estén firmes y retira restos de pegamento o suciedad que hayan quedado. ¡Listo! Ya tienes un objeto nuevo, original y totalmente funcional fabricado íntegramente con lo que antes era considerado basura electrónica.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beneficios -->
+                    <div class="mt-16 p-6 bg-green-50 border-l-4 border-green-500 rounded-r-xl">
+                        <h3 class="font-bold text-xl text-green-700 mb-2">✅ Beneficios de este proyecto</h3>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Evitas que materiales tóxicos lleguen a vertederos o contaminen el entorno.</li>
+                            <li>Ahorras materias primas naturales y energía al no usar materiales nuevos.</li>
+                            <li>Creas algo útil, decorativo y único con tu propio esfuerzo.</li>
+                            <li>Contribuyes activamente al cuidado del medio ambiente.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-dark text-white py-8 px-4">
+        <div class="container mx-auto max-w-7xl text-center">
+            <p class="opacity-80">© 2026 - Información sobre Basura Electrónica | Conciencia, Reciclaje y Reutilización</p>
+        </div>
+    </footer>
+</body>
+</html>
